@@ -4,16 +4,16 @@
   <p><strong>Cocina lo que quieras. A tu manera.</strong></p>
   <p>Plataforma web comercial y de descubrimiento culinario.<br/>Ingeniería frontend avanzada, diseño editorial y experiencias cinematográficas interactivas.</p>
   <p>
-    <a href="https://cookpilot.pro/"><img src="https://img.shields.io/badge/Live-cookpilot.pro-E9AA16?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live website"></a>
-    <img src="https://img.shields.io/badge/Next.js-16.2.4-111111?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js 16">
-    <img src="https://img.shields.io/badge/React-19.2.4-087EA4?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React 19">
-    <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript 5">
+    <a href="https://cookpilot.pro/"><img src="docs/assets/badges/live.svg" alt="Live website"></a>
+    <img src="docs/assets/badges/nextjs-version.svg" alt="Next.js 16">
+    <img src="docs/assets/badges/react-version.svg" alt="React 19">
+    <img src="docs/assets/badges/typescript-version.svg" alt="TypeScript 5">
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Motion-GSAP%20%2B%20ScrollTrigger-759B32?style=flat-square&amp;logo=gsap&amp;logoColor=white" alt="GSAP and ScrollTrigger">
-    <img src="https://img.shields.io/badge/Data-Supabase%20%2B%20PostgreSQL-3ECF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase and PostgreSQL">
-    <img src="https://img.shields.io/badge/Cloud-Vercel-111111?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel">
-    <img src="https://img.shields.io/badge/i18n-ES%20%2F%20EN-E9AA16?style=flat-square" alt="Spanish and English">
+    <img src="docs/assets/badges/motion.svg" alt="GSAP and ScrollTrigger">
+    <img src="docs/assets/badges/data.svg" alt="Supabase and PostgreSQL">
+    <img src="docs/assets/badges/cloud.svg" alt="Vercel">
+    <img src="docs/assets/badges/i18n.svg" alt="Spanish and English">
   </p>
   <p><a href="https://cookpilot.pro/"><strong>Explorar CookPilot ↗</strong></a> · <a href="https://cookpilot.pro/es/gallery">CookShare</a> · <a href="docs/cookpilot_artistic_direction.md">Dirección artística</a> · <a href="docs/cookshare/02_COOKSHARE_WEB_DISCOVERY_IMPLEMENTATION.md">Arquitectura web</a> · <a href="https://www.christopherpaz.dev/?experience=cookpilot-web#experience">Case study</a></p>
   <a href="https://cookpilot.pro/"><img src="https://raw.githubusercontent.com/Paz1CP/portfolio/65ac08d2fa461b997e726194861cf1fbface27c8/public/images/experience/CookPilot%20Web/landing_hero.png" alt="CookPilot Web — hero cinematográfico y tipografía editorial" width="100%" /></a>
@@ -208,11 +208,11 @@ flowchart LR
 
 | Capa | Tecnologías |
 |---|---|
-| Frontend | ![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| Creative development | ![GSAP](https://img.shields.io/badge/GSAP-648C32?style=flat-square&logo=gsap&logoColor=white) · ScrollTrigger · Motion · SVG · CSS3 · CSS Modules |
+| Frontend | ![Next.js](docs/assets/badges/nextjs.svg) ![React](docs/assets/badges/react.svg) ![TypeScript](docs/assets/badges/typescript.svg) |
+| Creative development | ![GSAP](docs/assets/badges/gsap.svg) · ScrollTrigger · Motion · SVG · CSS3 · CSS Modules |
 | Diseño | UI/UX · Art Direction · Design Tokens · Responsive Design · Light/Dark Themes |
-| Datos | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) · RPCs · REST |
-| Infraestructura | ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white) · Next.js runtime · CDN · HTTP caching |
+| Datos | ![Supabase](docs/assets/badges/supabase.svg) ![PostgreSQL](docs/assets/badges/postgresql.svg) · RPCs · REST |
+| Infraestructura | ![Vercel](docs/assets/badges/vercel.svg) · Next.js runtime · CDN · HTTP caching |
 | Distribución | Schema.org · JSON-LD · i18n · QR · Android App Links · Google Analytics |
 
 ## 📦 Organización del repositorio
