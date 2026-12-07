@@ -15,16 +15,7 @@ const nextConfig: NextConfig = {
     root: path.resolve("."),
   },
   images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "i.ytimg.com",
-      },
-      {
-        protocol: "https",
-        hostname: "media.cookpilot.pro",
-      },
-    ],
+    unoptimized: true,
   },
   async headers() {
     return [
